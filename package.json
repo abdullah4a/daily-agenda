@@ -4,8 +4,8 @@
   "type": "module",
   "scripts": {
     "postinstall": "nuxt prepare",
-    "dev": "node init && nuxt dev",
-    "build": "node init && nuxt build",
+    "dev": "nuxt dev",
+    "build": "nuxt build",
     "test": "vitest run",
     "lint": "eslint .",
     "typecheck": "nuxt typecheck"
